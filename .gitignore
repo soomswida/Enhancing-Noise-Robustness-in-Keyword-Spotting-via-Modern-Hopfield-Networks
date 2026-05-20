@@ -1,0 +1,17 @@
+# venv directory
+venv/
+.venv311/
+
+# dataset and checkpoint
+SpeechCommands/
+data/ 
+*.h5
+*.pt
+*.pth
+*.gz
+
+# cache
+__pycache__/
+*.pyc
+
+
