@@ -14,4 +14,5 @@ data/
 __pycache__/
 *.pyc
 
-
+# actual copy of the theis
+latex/
