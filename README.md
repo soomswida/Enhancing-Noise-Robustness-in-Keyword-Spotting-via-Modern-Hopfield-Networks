@@ -15,16 +15,13 @@ feature-level denoising module for keyword spotting (KWS) systems.
 ## Project Structure
 
 ```
-├── src/
-│   ├── data.py          # Dataset loading, mel-spectrogram caching, DataLoaders
-│   ├── models.py        # MelCNN baseline & MelCNNWithMHN hybrid model
-│   ├── hopfield.py      # Modern Hopfield Network memory module
-│   ├── train.py         # CNN baseline training script
-│   └── evaluate.py      # Noise injection & evaluation utilities
-├── notebooks/
-│   └── experiments.ipynb # Experiment notebook with all results
-├── checkpoints/         # Saved model weights
-├── report.md            # Project report
+├── README.md
+├── baseline.ipynb
+├── evaluate_noisy.py
+├── hopfield_mem.py
+├── mhn_classifier.py
+├── model.py
+├── requirements.txt
 └── README.md
 ```
 
